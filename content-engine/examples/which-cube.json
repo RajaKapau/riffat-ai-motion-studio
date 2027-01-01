@@ -1,0 +1,289 @@
+{
+  "title": "Which cube is bigger?",
+  "categories": [
+    "curiosity_illusion",
+    "educational_explainer",
+    "comparison",
+    "perfect_loop"
+  ],
+  "voiceover": false,
+  "duration": 20,
+  "audience_promise": "See why two identical 3D cubes appear different in size.",
+  "hook_candidates": [
+    "Which cube is bigger?",
+    "These cubes are identical.",
+    "Your eyes are lying."
+  ],
+  "selected_hook": "Which cube is bigger?",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3,
+      "visual": "Perspective camera sees a large orange cube and apparently smaller cyan cube side by side; actually equal mesh dimensions, cyan farther away.",
+      "camera": "Fixed perspective",
+      "motion": "Subtle matched rotation",
+      "text": "Which is bigger?",
+      "sfx": "Soft tick"
+    },
+    {
+      "start": 3,
+      "end": 7,
+      "visual": "Floor depth grid emerges; camera starts orbiting.",
+      "camera": "Smooth arc toward perpendicular view",
+      "motion": "Grid reveal",
+      "text": "Look closer",
+      "sfx": "Whoosh"
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "visual": "Side view orthographic-style proof with both equal cubes and identical 1-unit rulers; camera switches only after clear transition.",
+      "camera": "Orthographic comparison view with matched scale",
+      "motion": "Rulers align",
+      "text": "Same size.",
+      "sfx": "Click"
+    },
+    {
+      "start": 12,
+      "end": 16,
+      "visual": "Show a top view with camera and depth lines; near cube occupies a wider angle.",
+      "camera": "Top-down view",
+      "motion": "Sightlines reveal",
+      "text": "Different distance.",
+      "sfx": "Soft pop"
+    },
+    {
+      "start": 16,
+      "end": 20,
+      "visual": "Return to identical initial camera and object transforms; initial text appears before seam.",
+      "camera": "Ease into exact initial pose",
+      "motion": "Grid and lines fade",
+      "text": "Which is bigger?",
+      "sfx": "Reverse whoosh"
+    }
+  ],
+  "technique_review": [
+    {
+      "id": "visual_hook",
+      "decision": "apply",
+      "reason": "Open on two apparent sizes, with the question Which is bigger?"
+    },
+    {
+      "id": "curiosity_gap",
+      "decision": "apply",
+      "reason": "The two unequal apparent sizes invite a choice."
+    },
+    {
+      "id": "in_medias_res",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "contrast",
+      "decision": "apply",
+      "reason": "Warm orange and cool cyan distinguish identical cubes."
+    },
+    {
+      "id": "anticipation",
+      "decision": "apply",
+      "reason": "A slight camera pivot precedes the reveal."
+    },
+    {
+      "id": "progressive_reveal",
+      "decision": "apply",
+      "reason": "Reveal floor depth guides, then rotate to side view."
+    },
+    {
+      "id": "escalation",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "pattern_interrupt",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "prediction",
+      "decision": "apply",
+      "reason": "A brief pause lets viewers choose without compulsory interaction."
+    },
+    {
+      "id": "progress_indicator",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "micro_payoff",
+      "decision": "apply",
+      "reason": "The depth grid reveals the first clue."
+    },
+    {
+      "id": "compression",
+      "decision": "apply",
+      "reason": "No logo or intro; all beats contribute to the comparison."
+    },
+    {
+      "id": "visual_comparison",
+      "decision": "apply",
+      "reason": "Both cubes share edge markers and the same unit grid."
+    },
+    {
+      "id": "signaling",
+      "decision": "apply",
+      "reason": "Outline the corresponding edges."
+    },
+    {
+      "id": "spatial_contiguity",
+      "decision": "apply",
+      "reason": "Equal-size label beside the cubes."
+    },
+    {
+      "id": "temporal_contiguity",
+      "decision": "apply",
+      "reason": "Label only appears when side-on proof is clear."
+    },
+    {
+      "id": "coherence",
+      "decision": "apply",
+      "reason": "No extra props or unrelated claims."
+    },
+    {
+      "id": "segmentation",
+      "decision": "apply",
+      "reason": "Question, clue, reveal, proof, reset."
+    },
+    {
+      "id": "visual_hierarchy",
+      "decision": "apply",
+      "reason": "Cubes occupy center with clear color contrast."
+    },
+    {
+      "id": "silent_clarity",
+      "decision": "apply",
+      "reason": "Question and answer are on screen; geometry supplies evidence."
+    },
+    {
+      "id": "transformation",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "satisfying_motion",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "surprise",
+      "decision": "apply",
+      "reason": "Apparently unequal cubes are identical."
+    },
+    {
+      "id": "payoff",
+      "decision": "apply",
+      "reason": "Side view and shared edge rulers prove equal sizes."
+    },
+    {
+      "id": "loop",
+      "decision": "apply",
+      "reason": "Camera returns to exact start pose with matching light."
+    },
+    {
+      "id": "second_view_detail",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "sound_sync",
+      "decision": "apply",
+      "reason": "Optional ticks accompany reveal and reset."
+    },
+    {
+      "id": "dynamic_audio",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    },
+    {
+      "id": "share_trigger",
+      "decision": "apply",
+      "reason": "A familiar perspective trick becomes understandable."
+    },
+    {
+      "id": "original_angle",
+      "decision": "skip",
+      "reason": "Not needed for the single comparison premise; extra beats or effects could dilute proof."
+    }
+  ],
+  "scores": {
+    "hook": {
+      "value": 9,
+      "evidence": "Immediate visual paradox and short question."
+    },
+    "retention": {
+      "value": 8,
+      "evidence": "Prediction, depth clue, perspective reveal; pacing must be tested."
+    },
+    "payoff": {
+      "value": 9,
+      "evidence": "Equal rulers provide tangible proof."
+    },
+    "visual_potential": {
+      "value": 9,
+      "evidence": "True 3D camera and depth geometry."
+    },
+    "shareability": {
+      "value": 8,
+      "evidence": "Useful explanation of visual perspective; unvalidated audience reaction."
+    },
+    "silent_clarity": {
+      "value": 9,
+      "evidence": "Minimal text, same-scale proof; pending viewer test."
+    },
+    "originality": {
+      "value": 7,
+      "evidence": "Common perspective principle, original geometric staging."
+    },
+    "loopability": {
+      "value": 9,
+      "evidence": "Exact initial camera, objects and text specified; seam not yet verified."
+    },
+    "feasibility": {
+      "value": 8,
+      "evidence": "Only two cubes, guides and camera states; camera composition pending bench."
+    }
+  },
+  "gates": {
+    "facts": {
+      "status": "pending",
+      "evidence": "Verify projection and same physical dimensions in implementation."
+    },
+    "rights": {
+      "status": "pass",
+      "evidence": "Original primitive geometry and text; procedural or generated original SFX only, not third-party music."
+    },
+    "silent": {
+      "status": "pending",
+      "evidence": "Muted viewer test pending; scene design has visual proof."
+    },
+    "timeline": {
+      "status": "pass",
+      "evidence": "Contiguous 0–20 second scene plan."
+    },
+    "feasibility": {
+      "status": "pending",
+      "evidence": "Browser benchmark not yet executed."
+    }
+  },
+  "claims_and_sources": [
+    {
+      "claim": "Equal-sized cubes can have different apparent sizes at different perspective distances.",
+      "source": "Scene geometry and projection; verify with equal-size rulers and matching orthographic view."
+    }
+  ],
+  "rights_plan": [
+    "Original primitive meshes, text and SFX"
+  ],
+  "revision_history": [
+    "v1 original example; no audience data or independent reviewer."
+  ]
+}
