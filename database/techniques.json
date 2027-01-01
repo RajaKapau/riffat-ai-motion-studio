@@ -1,0 +1,217 @@
+{
+  "version": "0.3.0",
+  "scope": "all categories, without exclusions",
+  "evidence_note": "Clarity techniques informed by multimedia-learning research; retention and sharing techniques are creative hypotheses until measured on the account.",
+  "techniques": [
+    {
+      "id": "visual_hook",
+      "group": "Attention",
+      "action": "Open with the strongest legible visual, not an intro.",
+      "check": "First frame communicates the premise.",
+      "risk": "Overcrowding"
+    },
+    {
+      "id": "curiosity_gap",
+      "group": "Attention",
+      "action": "Show a real unanswered question.",
+      "check": "Viewer can state the question.",
+      "risk": "Clickbait"
+    },
+    {
+      "id": "in_medias_res",
+      "group": "Attention",
+      "action": "Start with the action already underway.",
+      "check": "No unnecessary setup.",
+      "risk": "Missing context"
+    },
+    {
+      "id": "contrast",
+      "group": "Attention",
+      "action": "Contrast scale, color, state or movement meaningfully.",
+      "check": "Difference visible without narration.",
+      "risk": "Misleading scale"
+    },
+    {
+      "id": "anticipation",
+      "group": "Retention",
+      "action": "Signal an approaching event.",
+      "check": "A visible cue forecasts the next beat.",
+      "risk": "Artificial delay"
+    },
+    {
+      "id": "progressive_reveal",
+      "group": "Retention",
+      "action": "Reveal one meaningful detail per beat.",
+      "check": "Each beat adds information.",
+      "risk": "Overlong reveal"
+    },
+    {
+      "id": "escalation",
+      "group": "Retention",
+      "action": "Increase consequence, scale or complexity.",
+      "check": "Each step advances the premise.",
+      "risk": "Noise without progress"
+    },
+    {
+      "id": "pattern_interrupt",
+      "group": "Retention",
+      "action": "Change framing or motion when useful.",
+      "check": "Change refocuses attention.",
+      "risk": "Distracting cuts"
+    },
+    {
+      "id": "prediction",
+      "group": "Retention",
+      "action": "Invite a mental prediction, then reveal outcome.",
+      "check": "Viewer has enough clues.",
+      "risk": "Unfair outcome"
+    },
+    {
+      "id": "progress_indicator",
+      "group": "Retention",
+      "action": "Show remaining steps when meaningful.",
+      "check": "Progress is visually apparent.",
+      "risk": "Decorative counts"
+    },
+    {
+      "id": "micro_payoff",
+      "group": "Retention",
+      "action": "Deliver a satisfying intermediate result.",
+      "check": "Intermediate beats reward attention.",
+      "risk": "Spoils ending"
+    },
+    {
+      "id": "compression",
+      "group": "Retention",
+      "action": "Remove dead time, repeated explanation and intros.",
+      "check": "Every beat has a function.",
+      "risk": "Too fast to read"
+    },
+    {
+      "id": "visual_comparison",
+      "group": "Clarity",
+      "action": "Align comparable units and use a common scale.",
+      "check": "Labels and reference points are consistent.",
+      "risk": "False equivalence"
+    },
+    {
+      "id": "signaling",
+      "group": "Clarity",
+      "action": "Highlight the focal object with light, color or arrow.",
+      "check": "Attention goes to the relevant detail.",
+      "risk": "Excessive highlights"
+    },
+    {
+      "id": "spatial_contiguity",
+      "group": "Clarity",
+      "action": "Put labels near relevant objects.",
+      "check": "No need to search for matching labels.",
+      "risk": "Crowded labels"
+    },
+    {
+      "id": "temporal_contiguity",
+      "group": "Clarity",
+      "action": "Show explanatory text with the relevant event.",
+      "check": "Label timing matches motion.",
+      "risk": "Premature reveal"
+    },
+    {
+      "id": "coherence",
+      "group": "Clarity",
+      "action": "Remove unnecessary objects, text and sounds.",
+      "check": "No distraction from core message.",
+      "risk": "Over-minimal design"
+    },
+    {
+      "id": "segmentation",
+      "group": "Clarity",
+      "action": "Divide a complex process into readable steps.",
+      "check": "Each step can be understood.",
+      "risk": "Fragmentation"
+    },
+    {
+      "id": "visual_hierarchy",
+      "group": "Clarity",
+      "action": "Use scale, composition and contrast to prioritize meaning.",
+      "check": "Clear focal point on a phone.",
+      "risk": "Competing focal points"
+    },
+    {
+      "id": "silent_clarity",
+      "group": "Clarity",
+      "action": "Communicate the causal sequence with motion and concise text.",
+      "check": "Muted viewer can explain outcome.",
+      "risk": "Dependence on SFX"
+    },
+    {
+      "id": "transformation",
+      "group": "Delight",
+      "action": "Change an object into a visibly related or surprising form.",
+      "check": "Before and after are legible.",
+      "risk": "Abrupt unexplained jump"
+    },
+    {
+      "id": "satisfying_motion",
+      "group": "Delight",
+      "action": "Use coherent trajectories, easing, spacing and clean alignment.",
+      "check": "Movement resolves naturally.",
+      "risk": "Repetitive filler"
+    },
+    {
+      "id": "surprise",
+      "group": "Delight",
+      "action": "Deliver a justified unexpected result.",
+      "check": "Twist resolves the premise.",
+      "risk": "Random twist"
+    },
+    {
+      "id": "payoff",
+      "group": "Delight",
+      "action": "Answer the opening question with visible evidence.",
+      "check": "Ending is meaningful even without replay.",
+      "risk": "Bait-and-switch"
+    },
+    {
+      "id": "loop",
+      "group": "Replay",
+      "action": "Connect last pose, camera, lighting and audio back to first.",
+      "check": "Frame seam and velocity continuity checked.",
+      "risk": "Forced loop weakens ending"
+    },
+    {
+      "id": "second_view_detail",
+      "group": "Replay",
+      "action": "Add optional details worth noticing on replay.",
+      "check": "Main message remains clear first time.",
+      "risk": "Clutter"
+    },
+    {
+      "id": "sound_sync",
+      "group": "Audio",
+      "action": "Attach SFX to meaningful motion events.",
+      "check": "Audio onsets align with motion.",
+      "risk": "Overmixing"
+    },
+    {
+      "id": "dynamic_audio",
+      "group": "Audio",
+      "action": "Use contrast, silence and layered textures intentionally.",
+      "check": "Important events audible without clipping.",
+      "risk": "Volume spikes"
+    },
+    {
+      "id": "share_trigger",
+      "group": "Value",
+      "action": "Offer a useful insight, surprise or transferable explanation.",
+      "check": "Viewer has a genuine reason to share.",
+      "risk": "Manipulative CTA"
+    },
+    {
+      "id": "original_angle",
+      "group": "Value",
+      "action": "Use a distinctive viewpoint, object or demonstration.",
+      "check": "Clear difference from common examples.",
+      "risk": "Novelty undermines truth"
+    }
+  ]
+}
