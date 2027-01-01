@@ -1,0 +1,39 @@
+{
+  "version": "0.3.0",
+  "categories": [
+    "curiosity_illusion",
+    "educational_explainer",
+    "transformation",
+    "comparison",
+    "satisfying",
+    "perfect_loop"
+  ],
+  "weights": {
+    "hook": 20,
+    "retention": 20,
+    "payoff": 15,
+    "visual_potential": 10,
+    "shareability": 10,
+    "silent_clarity": 10,
+    "originality": 5,
+    "loopability": 5,
+    "feasibility": 5
+  },
+  "minimum": 85,
+  "gates": [
+    "facts",
+    "rights",
+    "silent",
+    "timeline",
+    "feasibility"
+  ],
+  "anchors": {
+    "0": "absent",
+    "2": "severely weak",
+    "4": "weak",
+    "6": "adequate",
+    "8": "strong with specific evidence",
+    "10": "exceptional; no material weakness identified"
+  },
+  "calibrated": false
+}
