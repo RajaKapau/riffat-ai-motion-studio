@@ -1,0 +1,234 @@
+{
+  "title": "",
+  "categories": [],
+  "voiceover": false,
+  "duration": 24,
+  "audience_promise": "",
+  "hook_candidates": [],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 24,
+      "visual": "",
+      "camera": "",
+      "motion": "",
+      "text": "",
+      "sfx": ""
+    }
+  ],
+  "technique_review": [
+    {
+      "id": "visual_hook",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "curiosity_gap",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "in_medias_res",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "contrast",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "anticipation",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "progressive_reveal",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "escalation",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "pattern_interrupt",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "prediction",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "progress_indicator",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "micro_payoff",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "compression",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "visual_comparison",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "signaling",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "spatial_contiguity",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "temporal_contiguity",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "coherence",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "segmentation",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "visual_hierarchy",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "silent_clarity",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "transformation",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "satisfying_motion",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "surprise",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "payoff",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "loop",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "second_view_detail",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "sound_sync",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "dynamic_audio",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "share_trigger",
+      "decision": "skip",
+      "reason": ""
+    },
+    {
+      "id": "original_angle",
+      "decision": "skip",
+      "reason": ""
+    }
+  ],
+  "scores": {
+    "hook": {
+      "value": null,
+      "evidence": ""
+    },
+    "retention": {
+      "value": null,
+      "evidence": ""
+    },
+    "payoff": {
+      "value": null,
+      "evidence": ""
+    },
+    "visual_potential": {
+      "value": null,
+      "evidence": ""
+    },
+    "shareability": {
+      "value": null,
+      "evidence": ""
+    },
+    "silent_clarity": {
+      "value": null,
+      "evidence": ""
+    },
+    "originality": {
+      "value": null,
+      "evidence": ""
+    },
+    "loopability": {
+      "value": null,
+      "evidence": ""
+    },
+    "feasibility": {
+      "value": null,
+      "evidence": ""
+    }
+  },
+  "gates": {
+    "facts": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "rights": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "silent": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "timeline": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "feasibility": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  "claims_and_sources": [],
+  "rights_plan": [],
+  "revision_history": []
+}
